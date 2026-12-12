@@ -1,0 +1,12 @@
+services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+  shieldgate:
+    build: .
+    ports: ["3000:3000"]
+    environment:
+      - REDIS_URL=redis://redis:6379
+      - PORT=3000
+    depends_on: [redis]
+    restart: unless-stopped
