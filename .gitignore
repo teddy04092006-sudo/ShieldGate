@@ -1,2 +1,9 @@
 node_modules
 dist
+
+# Local environment & logs
+.env
+.env.local
+*.log
+coverage/
+.DS_Store
