@@ -3,7 +3,13 @@ dist
 
 # Local environment & logs
 .env
-.env.local
+.env.*
+!.env.example
 *.log
+*.tsbuildinfo
 coverage/
+
+# OS & IDE artifacts
 .DS_Store
+Thumbs.db
+.idea/
